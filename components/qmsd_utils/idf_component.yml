@@ -1,0 +1,13 @@
+version: "0.1.0"
+description: "qmsd utils"
+url: "https://github.com/diudiu-QvQ/wtag-esp/components/qmsd_utils"
+documentation: "https://github.com/diudiu-QvQ/wtag-esp/components/qmsd_utils/README.md"
+issues: "https://github.com/diudiu-QvQ/wtag-esp/issues"
+
+tags:
+   - "wtag"
+   - "utils"
+
+dependencies:
+  idf:
+    version: '>=4.4.0'
