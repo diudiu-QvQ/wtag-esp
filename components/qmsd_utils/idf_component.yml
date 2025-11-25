@@ -11,3 +11,5 @@ tags:
 dependencies:
   idf:
     version: '>=4.4.0'
+
+license: "MIT"
